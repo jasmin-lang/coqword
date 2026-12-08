@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Removed
+
+  - Support for Coq 8.19 – 8.20
+  - Support for mathcomp 2.4 – 2.5
+  - Support for Dune < 3.21
+
 ## [v3.6] — 2026-12-07
 
 ### Added

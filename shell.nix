@@ -1,15 +1,21 @@
-with import <nixpkgs> {};
+with import <nixpkgs> { };
 
 let
-  coqPackages = coqPackages_8_19;
-  mathcomp = coqPackages.mathcomp.override { version = "2.4.0"; };
+  rocqPackages = rocqPackages_9_1;
+  mathcomp = rocqPackages.mathcomp.override { version = "2.6.0"; };
 in
 
 stdenv.mkDerivation {
-name = "coqword-0.0.0";
+  name = "coqword-0.0.0";
 
-src = null;
+  src = null;
 
-buildInputs = [ ocaml dune coqPackages.coq mathcomp.ssreflect mathcomp.fingroup mathcomp.algebra ];
+  buildInputs = [
+    ocaml
+    dune
+    rocqPackages.rocq-core
+    rocqPackages.stdlib
+    mathcomp.algebra
+  ];
 
 }

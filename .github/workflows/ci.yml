@@ -6,13 +6,6 @@ jobs:
     strategy:
       matrix:
         image:
-        -  mathcomp/mathcomp:2.4.0-coq-8.20
-        -  mathcomp/mathcomp:2.5.0-coq-8.20
-        -  mathcomp/mathcomp:2.4.0-rocq-prover-9.0
-        -  mathcomp/mathcomp:2.5.0-rocq-prover-9.0
-        -  mathcomp/mathcomp:2.4.0-rocq-prover-9.1
-        -  mathcomp/mathcomp:2.5.0-rocq-prover-9.1
-        -  mathcomp/mathcomp:2.6.0-rocq-prover-9.2
         -  mathcomp/mathcomp:2.6.0-rocq-prover-9.3
       fail-fast: false
     steps:
