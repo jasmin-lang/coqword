@@ -2,6 +2,7 @@
  (name mathcomp.word)
  (package coq-mathcomp-word)
  (theories HB elpi elpi_elpi Stdlib mathcomp.boot mathcomp.finite_group mathcomp.order mathcomp.algebra)
+ (stdlib yes)
  (flags -w -ambiguous-paths
         -w -hiding-delimiting-key
         -w -notation-overridden
