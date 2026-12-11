@@ -13,5 +13,7 @@
         -w -deprecated-since-mathcomp-2.3.0
         -w -deprecated-since-mathcomp-2.4.0
         -w -deprecated-since-mathcomp-2.5.0
+        -w -deprecated-since-mathcomp-2.7.0
         ; the next line can be handled when requiring Rocq >= 9.2
-        -w -notation-for-abbreviation))
+        -w -notation-for-abbreviation
+        -w -deprecated-since-9.3))
